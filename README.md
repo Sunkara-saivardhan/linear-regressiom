@@ -1,28 +1,44 @@
-# Linear Regression Machine Learning Project
+# Linear Regression for Price Prediction
 
-## Description
+A notebook that trains a scikit-learn linear regression model to predict the dataset’s `price` column.
 
-This project demonstrates the implementation of a Linear Regression model to predict a continuous target variable using Machine Learning. The project covers data preprocessing, exploratory data analysis, feature selection, model training, evaluation, and prediction.
+## Problem
 
-The trained model is saved as a `model.pkl` file using Joblib and can be integrated into an application for making predictions on new data.
+Estimate a continuous price using the available predictors and evaluate the model on held-out data.
 
-## Project Objectives
+## Tech stack
 
-- Understand the fundamentals of Linear Regression.
-- Perform data preprocessing and exploratory data analysis.
-- Prepare features and target variables.
-- Train a Linear Regression model.
-- Evaluate model performance using regression metrics.
-- Save the trained model using Joblib.
-- Use the trained model for predictions on new data.
+Python, Jupyter, pandas, NumPy, scikit-learn, Matplotlib, seaborn, Joblib
 
-## Machine Learning Algorithm
+## Features
 
-### Linear Regression
+Explore the dataset, preprocess features, train a baseline, evaluate predictions, and export a model artifact.
 
-Linear Regression is a supervised Machine Learning algorithm used to predict a continuous numerical target variable based on one or more input features.
+## Approach
 
-The general equation is:
+The notebook uses `LinearRegression` and evaluates with mean squared error and R².
 
-```text
-y = β₀ + β₁x₁ + β₂x₂ + ... + βₙxₙ
+## Run locally
+
+Clone the repository and create a virtual environment.
+
+```bash
+git clone https://github.com/Sunkara-saivardhan/linear-regressiom.git
+cd linear-regressiom
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install jupyterlab pandas numpy scikit-learn matplotlib seaborn joblib
+python -m jupyterlab
+```
+
+Open `linear regression.ipynb`. The training CSV is supplied separately and the notebook expects a local path. Point the data-loading cell in your working copy at the CSV before running the cells in order.
+
+## Project structure
+
+`linear regression.ipynb` contains preprocessing and training. `model.pkl` is the saved artifact.
+
+## Screenshot
+
+<!-- Add a screenshot in docs/ or assets/ and link it here. -->
+
+_Actual versus predicted price plot to be added._
